@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="별과 행성, 우주의 원리를 탐구하고 퀴즈로 배우는 우주과학 공간">
-<title>ORBIT — 우주과학 탐구실</title>
+<title>ORBIT — 이지현 과학 탐구실</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,7 +28,7 @@
 <div class="aside-foot">정답을 선택하면 해설을 볼 수 있어요.<br><button class="reset" type="button" id="reset">다시 풀기</button></div>
 </aside>
 </div>
-<footer><span>ORBIT · 우주과학 탐구실</span><span>끝없는 우주, 계속되는 질문.</span></footer>
+<footer><span>ORBIT · 이지현 과학 탐구실</span><span>끝없는 우주, 계속되는 질문.</span></footer>
 <script>
 const cards = [...document.querySelectorAll('.quiz')];
 function updateProgress(){const count = cards.filter(card => card.dataset.done === 'true').length;document.getElementById('progress-fill').style.width = (count / cards.length * 100) + '%';document.getElementById('progress-text').textContent = count + ' / ' + cards.length + ' 문제 완료';document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow', count);}
