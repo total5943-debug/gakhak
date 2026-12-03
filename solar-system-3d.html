@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 3D — ORBIT</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="solar-system-3d.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+  <script src="solar-system-3d.js" defer></script>
+</head>
+<body class="observatory">
+  <header><a class="brand" href="index.html" aria-label="ORBIT 홈"><span class="mark" aria-hidden="true"></span>ORBIT</a><nav aria-label="주요 메뉴"><a href="index.html">홈</a><a href="solar-system.html">태양계</a><a href="solar-system-3d.html" aria-current="page">태양계 3D</a></nav><span class="header-note">INTERACTIVE OBSERVATORY</span></header>
+  <main class="space-stage" id="space-stage" aria-label="태양계 3D 관측 공간">
+    <div id="space-canvas"></div><div id="planet-labels" aria-hidden="true"></div>
+    <section class="space-heading"><span class="eyebrow">EXPLORE / SOLAR SYSTEM</span><h1>나만의 우주 관측소</h1><p>시선을 돌려, 새로운 세계를 발견하세요.</p></section>
+    <div class="space-load" id="space-load" role="status"><span class="load-orbit"></span><strong>우주를 펼치는 중입니다</strong><p>첫 실행에는 인터넷 연결이 필요합니다.</p></div>
+    <section class="space-info glass" aria-labelledby="focus-name"><div class="space-info-top"><span class="eyebrow" id="focus-type">OUR STAR</span><span class="space-tag">3D 탐구</span></div><h2 id="focus-name">태양계</h2><p id="focus-description">태양과 여덟 행성의 움직임을 살펴보세요. 행성이나 아래 이름을 선택하면 가까이 다가갑니다.</p><div class="space-tip">드래그 · 회전<br>휠 / 두 손가락 · 확대와 축소</div><button id="reset-camera" type="button">전체 태양계 보기</button></section>
+    <section class="space-controls glass" aria-label="관측 설정"><div class="control-heading">관측 설정 <span>SIMULATION</span></div><button id="toggle-motion" type="button" aria-pressed="false">공전 일시정지</button><label for="orbit-speed">공전 속도 <output id="speed-value">1×</output></label><input id="orbit-speed" type="range" min="0.1" max="5" step="0.1" value="1"><label class="check-row"><input id="show-orbits" type="checkbox" checked>궤도 표시</label><label class="check-row"><input id="show-labels" type="checkbox" checked>행성 이름 표시</label><button id="top-view" type="button">위에서 보기</button></section>
+    <div class="space-bottom"><div class="planet-picker glass" id="planet-picker" role="group" aria-label="관찰할 천체 선택"></div><p class="space-note">학습용 시각화 · 크기, 거리, 공전 속도는 실제 비율과 다릅니다. 표면은 절차적으로 생성한 표현입니다.</p></div>
+  </main>
+</body>
+</html>

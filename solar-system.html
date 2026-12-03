@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="태양과 여덟 행성의 특징을 살펴보고 태양계 문제에 도전해 보세요.">
+  <title>우리의 태양계 — ORBIT</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="solar-system.js" defer></script>
+  <script src="sfx.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html" aria-label="ORBIT 홈"><span class="mark" aria-hidden="true"></span>ORBIT</a>
+    <nav aria-label="주요 메뉴"><a href="index.html">홈</a><a href="#planets">여덟 행성</a><button type="button" class="solar-nav-quiz" data-open-solar-quiz aria-haspopup="dialog" aria-controls="solar-quiz-dialog">태양계 퀴즈</button><a href="solar-system-3d.html">태양계 3D</a></nav>
+    <span class="header-note">우주를 이해하는 작은 시작</span>
+  </header>
+  <div class="layout solar-page">
+    <main>
+      <a class="back-link" href="index.html#explore">우주 탐구 홈으로</a>
+      <section class="hero solar-hero">
+        <div class="stars" aria-hidden="true"></div>
+        <div class="solar-sun" role="img" aria-label="빛을 내는 태양의 개념 일러스트"></div>
+        <div class="hero-copy">
+          <div class="eyebrow">OUR SOLAR SYSTEM</div>
+          <h1>하나의 태양,<br><span>여덟 개의 세계.</span></h1>
+          <p>우리가 살고 있는 지구에서 멀리 있는 해왕성까지. 태양 주위를 도는 이웃 행성들을 만나보세요.</p>
+          <a class="cta" href="#planets">행성 살펴보기</a>
+        </div>
+        <span class="caption">태양을 표현한 개념 일러스트</span>
+      </section>
+      <section class="solar-intro" aria-labelledby="solar-title">
+        <div class="section-title"><h2 id="solar-title">태양계는 어떤 곳일까요?</h2></div>
+        <p>태양계는 태양과 그 중력에 묶인 천체들로 이루어져 있습니다. 여덟 행성뿐 아니라 위성, 왜소행성, 소행성, 혜성도 태양계의 일원입니다. 태양은 스스로 빛을 내는 별이고, 행성은 태양의 빛을 반사합니다.</p>
+      </section>
+      <section id="planets" aria-labelledby="planets-title">
+        <div class="section-title"><h2 id="planets-title">여덟 행성 알아보기</h2><span>EIGHT WORLDS</span></div>
+        <nav class="solar-category-nav" aria-label="행성 분류 선택">
+          <button type="button" id="terrestrial-button" aria-controls="terrestrial-panel" aria-pressed="true" data-planet-category="terrestrial">지구형 행성</button>
+          <button type="button" id="jovian-button" aria-controls="jovian-panel" aria-pressed="false" data-planet-category="jovian">목성형 행성</button>
+        </nav>
+        <p class="solar-category-status" id="solar-category-status" aria-live="polite">지구형 행성 · 수성, 금성, 지구, 화성</p>
+<section id="terrestrial-panel" aria-labelledby="terrestrial-button"><p class="solar-category-intro">암석으로 이루어진 단단한 표면을 가진 네 행성입니다.</p><div class="solar-grid solar-grid-overview">
+<article class="topic solar-planet-card solar-clickable-card"><small>MERCURY · 암석형 행성</small><h3><button type="button" class="solar-card-trigger" data-sfx="mercury" data-open-solar-quiz aria-haspopup="dialog" aria-controls="solar-quiz-dialog">수성<span class="solar-card-hint">태양계 문제 풀기</span></button></h3><p>태양과 가장 가까운 행성이자 태양계에서 가장 작은 행성입니다. 대기가 매우 희박해 낮과 밤의 온도 차가 큽니다.</p></article>
+<article class="topic solar-planet-card solar-clickable-card"><small>VENUS · 암석형 행성</small><h3><button type="button" class="solar-card-trigger" data-open-venus-quiz aria-haspopup="dialog" aria-controls="venus-quiz-dialog">금성<span class="solar-card-hint">금성 문제 풀기</span></button></h3><p>두꺼운 이산화탄소 대기와 강한 온실효과 때문에 표면이 매우 뜨겁습니다. 태양과 더 가까운 수성보다 표면이 뜨겁습니다.</p></article>
+<article class="topic solar-planet-card"><small>EARTH · 암석형 행성</small><h3>지구</h3><p>우리가 살아가는 행성입니다. 표면에 넓은 액체 물의 바다가 있으며, 현재까지 생명체의 존재가 확인된 유일한 행성입니다.</p></article>
+<article class="topic solar-planet-card"><small>MARS · 암석형 행성</small><h3>화성</h3><p>표면의 산화철 때문에 붉게 보입니다. 대기가 희박하며, 로봇 탐사선들이 지형과 과거의 물 흔적을 조사해 왔습니다.</p></article>
+</div></section>
+<section id="jovian-panel" aria-labelledby="jovian-button" hidden><p class="solar-category-intro">여기서는 목성·토성·천왕성·해왕성을 목성형 행성으로 묶어 살펴봅니다. 세부적으로는 목성·토성이 가스형 거대 행성, 천왕성·해왕성이 얼음형 거대 행성에 해당합니다.</p><div class="solar-grid solar-grid-overview">
+<article class="topic solar-planet-card"><small>JUPITER · 가스형 거대 행성</small><h3>목성</h3><p>태양계에서 가장 큰 행성입니다. 주로 수소와 헬륨으로 이루어져 있으며, 대기에는 띠 모양의 구름과 거대한 폭풍이 있습니다.</p></article>
+<article class="topic solar-planet-card"><small>SATURN · 가스형 거대 행성</small><h3>토성</h3><p>얼음과 암석 입자로 이루어진 뚜렷한 고리가 특징입니다. 토성뿐 아니라 목성, 천왕성, 해왕성에도 고리가 있습니다.</p></article>
+<article class="topic solar-planet-card"><small>URANUS · 얼음형 거대 행성</small><h3>천왕성</h3><p>자전축이 크게 기울어져 옆으로 누운 듯 회전합니다. 대기 속 메테인은 붉은빛을 흡수해 청록빛을 띠게 합니다.</p></article>
+<article class="topic solar-planet-card"><small>NEPTUNE · 얼음형 거대 행성</small><h3>해왕성</h3><p>여덟 행성 중 태양에서 가장 멀리 있습니다. 대기에서는 강한 바람과 폭풍이 관측됩니다.</p></article>
+</div></section>
+        <div class="solar-summary-wrap">
+          <section class="topic solar-overview" aria-labelledby="solar-overview-title">
+            <small>SOLAR SYSTEM AT A GLANCE</small>
+            <h3 id="solar-overview-title">태양계 한눈에 정리하기</h3>
+            <p>태양에서 가까운 순서대로 여덟 행성을 살펴보세요.</p>
+            <ol class="solar-sequence" aria-label="태양에서 가까운 행성 순서">
+              <li>수성</li><li>금성</li><li>지구</li><li>화성</li><li>목성</li><li>토성</li><li>천왕성</li><li>해왕성</li>
+            </ol>
+            <p>수성부터 화성까지는 암석형 행성, 목성과 토성은 가스형 거대 행성, 천왕성과 해왕성은 얼음형 거대 행성입니다.</p>
+            <div class="fact"><strong>명왕성은 어디에 있나요?</strong><p>명왕성은 왜소행성으로 분류됩니다. 태양계에서 사라진 것이 아니라, 여덟 행성과 다른 분류에 속하는 태양계의 천체입니다.</p></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+  </div>
+    <dialog class="solar-quiz-dialog" id="solar-quiz-dialog" aria-labelledby="solar-dialog-title">
+<form method="dialog" class="solar-dialog-close-form"><button type="submit" class="solar-dialog-close" autofocus>닫기</button></form>
+      <div class="aside-head"><span class="eyebrow">SOLAR CHALLENGE</span><h2 id="solar-dialog-title">태양계 탐구 퀴즈</h2><p>답을 선택하고, 정답을 확인한 뒤 다음 문제로 넘어가세요.</p></div>
+      <!-- QUESTIONS:solar:START -->
+<article class="quiz" data-answer="2" data-explanation="정답은 지구입니다. 태양에서 가까운 순서는 수성, 금성, 지구, 화성 순으로 이어집니다." data-wrong1="수성은 태양에서 첫 번째로 가까운 행성입니다." data-wrong2="금성은 두 번째 행성입니다. 세 번째는 지구입니다." data-wrong3=""><div class="quiz-meta"><span>행성의 순서</span><span class="badge">기초</span></div><h3>태양에서 세 번째로 가까운 행성은 무엇일까요?</h3><div class="answers"><button type="button">수성</button><button type="button">금성</button><button type="button">지구</button></div><p class="feedback" aria-live="polite"></p></article>
+<article class="quiz" data-answer="1" data-explanation="아니요. 금성은 두꺼운 대기의 강한 온실효과 때문에 수성보다 표면이 뜨겁습니다." data-wrong1="태양과의 거리만으로 표면 온도가 결정되지는 않습니다. 금성은 두꺼운 대기의 온실효과로 수성보다 표면이 뜨겁습니다." data-wrong2="" data-wrong3=""><div class="quiz-meta"><span>행성의 특징</span><span class="badge">기초</span></div><h3>태양과 가장 가까운 수성이 표면도 가장 뜨거울까요?</h3><div class="answers"><button type="button">맞아요</button><button type="button">아니에요</button></div><p class="feedback" aria-live="polite"></p></article>
+<article class="quiz" data-answer="1" data-explanation="아니요. 목성, 토성, 천왕성, 해왕성 모두 고리가 있습니다. 토성의 고리가 특히 크고 뚜렷하게 보입니다." data-wrong1="토성의 고리가 특히 뚜렷할 뿐, 목성&#183;천왕성&#183;해왕성에도 고리가 있습니다." data-wrong2="" data-wrong3=""><div class="quiz-meta"><span>고리가 있는 행성</span><span class="badge">기초</span></div><h3>태양계에서 고리가 있는 행성은 토성뿐일까요?</h3><div class="answers"><button type="button">맞아요</button><button type="button">아니에요</button></div><p class="feedback" aria-live="polite"></p></article>
+<!-- QUESTIONS:solar:END -->
+      <a class="topic-link" href="index.html#quiz">홈의 우주 퀴즈 풀기</a>
+    </dialog>
+  <dialog class="solar-quiz-dialog" id="venus-quiz-dialog" aria-labelledby="venus-dialog-title">
+    <form method="dialog" class="solar-dialog-close-form"><button type="submit" class="solar-dialog-close" autofocus>닫기</button></form>
+    <div class="aside-head"><span class="eyebrow">VENUS CHALLENGE</span><h2 id="venus-dialog-title">금성 탐구 퀴즈</h2><p>답을 선택하고, 정답을 확인한 뒤 다음 문제로 넘어가세요.</p></div>
+    <!-- QUESTIONS:venus:START -->
+<article class="quiz" data-answer="1" data-explanation="정답은 두 번째입니다. 태양에서 가까운 순서로 수성, 금성, 지구, 화성이 이어집니다." data-wrong1="태양에서 첫 번째 행성은 수성입니다." data-wrong2="" data-wrong3="태양에서 세 번째 행성은 지구입니다. 금성은 두 번째입니다."><div class="quiz-meta"><span>행성의 순서</span><span class="badge">기초</span></div><h3>금성은 태양에서 몇 번째로 가까운 행성일까요?</h3><div class="answers"><button type="button">첫 번째</button><button type="button">두 번째</button><button type="button">세 번째</button></div><p class="feedback" aria-live="polite"></p></article>
+<article class="quiz" data-answer="0" data-explanation="이산화탄소가 주성분인 두꺼운 대기의 강한 온실효과 때문입니다. 열이 우주로 빠져나가기 어려워 표면이 매우 뜨겁게 유지됩니다." data-wrong1="" data-wrong2="금성은 수성보다 태양에서 멀리 있습니다. 높은 표면 온도의 핵심 원인은 강한 온실효과입니다." data-wrong3="금성은 태양빛을 반사하는 행성입니다. 높은 표면 온도는 강한 온실효과로 설명됩니다."><div class="quiz-meta"><span>대기와 온도</span><span class="badge">기초</span></div><h3>금성이 수성보다 태양에서 멀리 있는데도 표면이 더 뜨거운 이유는 무엇일까요?</h3><div class="answers"><button type="button">강한 온실효과 때문에</button><button type="button">태양에 더 가깝기 때문에</button><button type="button">스스로 빛을 내기 때문에</button></div><p class="feedback" aria-live="polite"></p></article>
+<article class="quiz" data-answer="0" data-explanation="정답은 지구형 행성입니다. 금성은 수성, 지구, 화성과 함께 암석으로 이루어진 단단한 표면을 가진 행성으로 분류됩니다." data-wrong1="" data-wrong2="금성은 암석으로 이루어진 단단한 표면이 있는 지구형 행성입니다. 목성형 행성에 속하지 않습니다." data-wrong3=""><div class="quiz-meta"><span>행성의 분류</span><span class="badge">기초</span></div><h3>금성은 지구형 행성일까요, 목성형 행성일까요?</h3><div class="answers"><button type="button">지구형 행성</button><button type="button">목성형 행성</button></div><p class="feedback" aria-live="polite"></p></article>
+<!-- QUESTIONS:venus:END -->
+  </dialog>
+  <footer><span>ORBIT · 우주과학 탐구실</span><a href="index.html">홈으로 돌아가기</a></footer>
+</body>
+</html>

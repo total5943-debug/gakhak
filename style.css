@@ -1,0 +1,564 @@
+:root{
+  color-scheme:dark;
+  --bg:#08090b;
+  --panel:#111317;
+  --line:#282b31;
+  --muted:#a6aab4;
+  --accent:#c1ed83
+}
+*{
+  box-sizing:border-box
+}
+html{
+  scroll-behavior:smooth
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#f4f5f7;
+  font-family:'Malgun Gothic','Segoe UI',sans-serif;
+  line-height:1.65
+}
+a{
+  color:inherit;
+  text-decoration:none
+}
+button{
+  font:inherit;
+  cursor:pointer
+}
+header{
+  height:88px;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 5%;
+  gap:24px
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  font-size:25px;
+  font-weight:800;
+  letter-spacing:4px
+}
+.mark{
+  width:30px;
+  height:30px;
+  border:1px solid var(--accent);
+  border-radius:50%;
+  transform:rotate(-30deg);
+  position:relative
+}
+.mark:after{
+  content:'';
+  position:absolute;
+  inset:9px -9px;
+  border:1px solid var(--accent);
+  border-radius:50%
+}
+nav{
+  display:flex;
+  gap:30px;
+  color:var(--muted);
+  font-size:14px
+}
+nav a:hover{
+  color:var(--accent)
+}
+.header-note{
+  font-size:13px;
+  color:var(--muted)
+}
+.layout{
+  max-width:1600px;
+  margin:auto;
+  padding:36px 5% 64px;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 340px;
+  gap:32px
+}
+.eyebrow{
+  font-size:13px;
+  letter-spacing:3px;
+  color:var(--accent);
+  font-weight:600
+}
+.hero{
+  min-height:470px;
+  position:relative;
+  overflow:hidden;
+  border:1px solid var(--line);
+  background:radial-gradient(ellipse at 80% 60%,#17212d 0, #0b1018 38%,#080a0e 70%);
+  padding:44px 36px;
+  display:flex;
+  align-items:center
+}
+.stars{
+  position:absolute;
+  inset:0;
+  background-image:radial-gradient(1px 1px at 15% 20%,#fff 90%,transparent),radial-gradient(1px 1px at 72% 12%,#fff 90%,transparent),radial-gradient(2px 2px at 88% 28%,#b7cff1 90%,transparent),radial-gradient(1px 1px at 33% 77%,#fff 90%,transparent),radial-gradient(1px 1px at 91% 85%,#fff 90%,transparent);
+  background-size:230px 220px
+}
+.planet{
+  position:absolute;
+  right:-90px;
+  top:75px;
+  width:390px;
+  height:390px;
+  border-radius:50%;
+  background:radial-gradient(circle at 28% 24%,#8fabc2 0,#37516a 24%,#152434 46%,#05070b 72%);
+  box-shadow:-7px -4px 18px #b4d4f447,inset 12px 7px 25px #b6d6e82e;
+  transform:rotate(-18deg)
+}
+.planet:after{
+  content:'';
+  position:absolute;
+  width:150%;
+  height:24%;
+  left:-25%;
+  top:40%;
+  border:17px solid #8c9ca447;
+  border-left-color:#adc1d36e;
+  border-bottom-color:#adbec575;
+  border-radius:50%;
+  transform:rotate(-18deg);
+  box-shadow:0 5px 0 #91a5b329,0 12px 0 #91a5b319
+}
+.hero-copy{
+  position:relative;
+  z-index:1;
+  max-width:470px
+}
+h1{
+  font-size:clamp(35px,3.6vw,56px);
+  line-height:1.3;
+  letter-spacing:-2px;
+  margin:22px 0
+}
+h1 span{
+  color:var(--accent)
+}
+.hero p{
+  max-width:330px;
+  color:#b8bfcc;
+  font-size:16px
+}
+.cta{
+  display:inline-block;
+  background:var(--accent);
+  color:#10170b;
+  padding:12px 22px;
+  font-size:14px;
+  font-weight:700;
+  margin-top:20px;
+  border-radius:5px
+}
+.caption{
+  position:absolute;
+  bottom:18px;
+  right:20px;
+  font-size:12px;
+  color:#9ba7b8
+}
+.section-title{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  margin:32px 0 17px;
+  gap:16px
+}
+h2{
+  font-size:21px;
+  letter-spacing:-.7px;
+  margin:0
+}
+.section-title span{
+  color:var(--muted);
+  font-size:13px
+}
+.topics{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px
+}
+.topic{
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:22px;
+  border-radius:8px
+}
+.topic-icon{
+  font-size:30px;
+  color:var(--accent);
+  height:54px
+}
+.topic small{
+  font-size:12px;
+  color:var(--muted);
+  letter-spacing:2px
+}
+.topic h3{
+  font-size:18px;
+  margin:10px 0
+}
+.topic p{
+  font-size:14px;
+  color:var(--muted);
+  margin:0
+}
+.topic summary{
+  cursor:pointer;
+  color:var(--accent);
+  font-size:14px;
+  margin-top:22px
+}
+.topic details p{
+  margin-top:12px;
+  color:#d5d8df
+}
+.fact{
+  margin-top:24px;
+  border-top:1px solid var(--line);
+  padding:24px 0;
+  display:flex;
+  gap:22px;
+  align-items:flex-start
+}
+.fact strong{
+  font-size:13px;
+  white-space:nowrap;
+  color:var(--accent)
+}
+.fact p{
+  margin:0;
+  font-size:14px;
+  color:var(--muted)
+}
+aside{
+  border-left:1px solid var(--line);
+  padding-left:28px
+}
+.aside-head{
+  margin:0 0 22px
+}
+.aside-head h2{
+  margin-top:9px;
+  font-size:24px
+}
+.aside-head p{
+  font-size:14px;
+  color:var(--muted);
+  margin:8px 0
+}
+.progress{
+  background:#25282e;
+  height:4px;
+  margin-top:19px;
+  border-radius:4px;
+  overflow:hidden
+}
+.progress div{
+  height:100%;
+  width:0;
+  background:var(--accent);
+  transition:width .3s
+}
+.count{
+  font-size:12px;
+  color:var(--muted);
+  margin-top:8px;
+  display:block
+}
+.quiz{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:21px;
+  margin-bottom:17px
+}
+.quiz-meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:12px;
+  color:var(--muted)
+}
+.badge{
+  color:var(--accent);
+  background:#c1ed8310;
+  border:1px solid #c1ed832d;
+  border-radius:4px;
+  padding:2px 8px
+}
+.quiz h3{
+  font-size:16px;
+  line-height:1.65;
+  margin:17px 0
+}
+.answers{
+  display:grid;
+  gap:8px
+}
+.answers button{
+  background:#191c22;
+  border:1px solid #30343d;
+  color:#c9cdd5;
+  border-radius:5px;
+  text-align:left;
+  padding:9px 12px;
+  font-size:14px
+}
+.answers button:hover{
+  border-color:#9ca6b6;
+  color:white
+}
+.answers button.correct{
+  background:#c1ed8314;
+  border-color:var(--accent);
+  color:var(--accent)
+}
+.answers button.wrong{
+  border-color:#ee9a9a;
+  color:#ee9a9a
+}
+.feedback{
+  font-size:13px;
+  color:#c9d9b4;
+  margin:12px 0 0
+}
+.feedback:empty{
+  display:none
+}
+.aside-foot{
+  color:var(--muted);
+  font-size:12px;
+  text-align:center;
+  padding:5px
+}
+.reset{
+  background:transparent;
+  border:0;
+  color:var(--accent);
+  font-size:13px;
+  text-decoration:underline;
+  padding:8px
+}
+footer{
+  border-top:1px solid var(--line);
+  padding:24px 5%;
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  color:#858b97
+}
+a:focus-visible,button:focus-visible,summary:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:5px
+}
+@media(min-width:1500px){
+  .planet{
+    right:-20px
+  }
+}
+@media(max-width:1100px){
+  .layout{
+    grid-template-columns:minmax(0,1fr) 300px;
+    gap:22px;
+    padding-left:3%;
+    padding-right:3%
+  }
+  aside{
+    padding-left:20px
+  }
+  .hero{
+    padding:30px
+  }
+  .planet{
+    opacity:.65;
+    right:-180px
+  }
+  .topics{
+    grid-template-columns:1fr
+  }
+  .topic{
+    padding:20px
+  }
+  .topic-icon{
+    float:right
+  }
+  .topic summary{
+    margin-top:12px
+  }
+}
+@media(max-width:760px){
+  header{
+    height:auto;
+    min-height:80px;
+    padding:20px 6%;
+    flex-wrap:wrap
+  }
+  .header-note{
+    display:none
+  }
+  nav{
+    gap:18px;
+    font-size:13px
+  }
+  .layout{
+    display:block;
+    padding:22px 6% 35px
+  }
+  .hero{
+    min-height:460px;
+    padding:28px
+  }
+  .hero-copy{
+    max-width:100%
+  }
+  .hero p{
+    max-width:260px
+  }
+  .planet{
+    right:-200px;
+    top:110px;
+    opacity:.5
+  }
+  h1{
+    font-size:39px
+  }
+  .section-title span{
+    display:none
+  }
+  aside{
+    border-left:0;
+    border-top:1px solid var(--line);
+    padding:28px 0 0;
+    margin-top:18px
+  }
+  .fact{
+    display:block
+  }
+  .fact p{
+    margin-top:9px
+  }
+  footer{
+    gap:20px;
+    flex-wrap:wrap
+  }
+}
+
+/* Shared topic navigation and solar-system page */
+.topic-link {
+  display: inline-block;
+  margin-top: 22px;
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.back-link:hover { color: var(--accent); }
+.solar-hero { background: radial-gradient(ellipse at 85% 50%, #302012, #080a0e 65%); }
+.solar-sun {
+  position: absolute;
+  right: -100px;
+  top: 75px;
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff2bf, #f5b543 40%, #cd6020 80%);
+  box-shadow: 0 0 60px #f5b54338, 0 0 110px #cd602026;
+}
+.solar-intro p { color: var(--muted); font-size: 16px; }
+.solar-order { padding: 20px; border-left: 2px solid var(--accent); background: var(--panel); }
+.solar-order strong { color: var(--accent); }
+.solar-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.solar-grid .topic p { font-size: 16px; }
+.solar-answer summary { color: var(--accent); cursor: pointer; font-size: 14px; }
+.solar-answer p { color: var(--muted); font-size: 16px; margin-bottom: 0; }
+@media (max-width: 1100px) {
+  .solar-sun { right: -210px; opacity: .5; }
+  .solar-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .solar-sun { right: -200px; top: 120px; opacity: .4; }
+}
+/* Solar-system content: two cards, two cards, one full-width block. */
+.solar-page > main { min-width: 0; }
+.solar-grid-overview { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.solar-pair > h3 { margin: 0 0 20px; color: var(--accent); }
+.solar-member + .solar-member { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line); }
+.solar-member h4 { font-size: 20px; margin: 8px 0; }
+.solar-overview { grid-column: 1 / -1; }
+.solar-sequence { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 22px 0; }
+.solar-sequence li { flex: 1 1 70px; padding: 10px; text-align: center; background: #191c22; border: 1px solid var(--line); border-radius: 5px; }
+.solar-overview .fact { margin-bottom: 0; padding-bottom: 0; }
+@media (max-width: 1100px) and (min-width: 761px) {
+  .solar-pair { padding: 16px; }
+}
+@media (max-width: 760px) {
+  .solar-grid-overview { grid-template-columns: 1fr; }
+}
+/* Planet category navigation: four cards (2 x 2) and shared summary. */
+.solar-category-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.solar-category-nav button { padding: 12px 22px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--muted); font-size: 16px; }
+.solar-category-nav button:hover { border-color: var(--accent); color: var(--accent); }
+.solar-category-nav button[aria-pressed="true"] { background: var(--accent); color: #10170b; border-color: var(--accent); font-weight: 700; }
+.solar-category-status { color: var(--accent); font-size: 14px; margin: 18px 0 8px; }
+.solar-category-intro { color: var(--muted); margin: 0 0 20px; font-size: 16px; }
+.solar-summary-wrap { margin-top: 16px; }
+.solar-page [hidden] { display: none !important; }
+@media (max-width: 760px) {
+  .solar-category-nav button { flex: 1; padding: 12px; }
+}
+/* Solar page: full-width content and centered quiz modal. */
+.layout.solar-page { grid-template-columns: minmax(0, 1fr); }
+.solar-clickable-card { position: relative; }
+.solar-clickable-card:hover { border-color: var(--accent); }
+.solar-card-trigger { border: 0; background: transparent; color: inherit; padding: 0; text-align: left; font: inherit; }
+.solar-card-trigger::after { content: ''; position: absolute; inset: 0; border-radius: 8px; }
+.solar-card-trigger:focus-visible { outline: none; }
+.solar-clickable-card:focus-within { outline: 2px solid var(--accent); outline-offset: 4px; }
+.solar-card-hint { display: block; color: var(--accent); font-size: 14px; font-weight: 400; margin-top: 8px; }
+.solar-nav-quiz { padding: 0; border: 0; background: none; color: inherit; font: inherit; }
+.solar-nav-quiz:hover { color: var(--accent); }
+.solar-quiz-dialog { box-sizing: border-box; width: min(640px, calc(100% - 32px)); max-height: calc(100dvh - 48px); margin: auto; padding: 28px; background: var(--bg); color: #f4f5f7; border: 1px solid var(--line); border-radius: 16px; overflow-y: auto; box-shadow: 0 24px 90px #0009; }
+.solar-quiz-dialog::backdrop { background: #000b; backdrop-filter: blur(5px); }
+.solar-dialog-close-form { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+.solar-dialog-close { padding: 8px 16px; background: var(--panel); color: var(--accent); border: 1px solid var(--line); border-radius: 6px; }
+body.solar-modal-open { overflow: hidden; }
+@media (max-width: 760px) {
+  .solar-quiz-dialog { padding: 20px; max-height: calc(100dvh - 32px); }
+}
+/* Quiz slides: one question and persistent navigation per dialog. */
+.solar-quiz-dialog [hidden] { display: none !important; }
+.solar-quiz-dialog .quiz { margin-bottom: 16px; padding: 18px; }
+.solar-slide-status { color: var(--accent); font-size: 14px; margin: 0 0 12px; }
+.solar-slide-controls { display: flex; justify-content: space-between; gap: 12px; position: sticky; bottom: -1px; padding: 12px 0; background: var(--bg); }
+.solar-slide-controls button { border: 1px solid var(--line); border-radius: 6px; padding: 10px 18px; background: var(--accent); color: #10170b; }
+.solar-slide-controls button:disabled { opacity: .4; cursor: not-allowed; }
+.solar-slide-completion { padding: 24px 0; font-size: 20px; }
+.solar-quiz-dialog .aside-head { margin-bottom: 12px; }
+.solar-quiz-dialog .feedback { overflow-wrap: anywhere; }
+@media (max-height: 700px) {
+  .solar-quiz-dialog { padding: 16px; }
+  .solar-dialog-close-form { margin-bottom: 4px; }
+  .solar-quiz-dialog .aside-head p { margin: 4px 0; }
+}
+/* Review one missed question at a time after completion. */
+.solar-slide-completion { padding: 8px 0; font-size: 16px; }
+.solar-slide-completion > h3 { margin: 0 0 12px; }
+.solar-slide-completion > p { color: var(--muted); font-size: 14px; }
+.solar-review-card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+.solar-review-card h4 { font-size: 17px; margin: 8px 0 16px; }
+.solar-review-card p { font-size: 14px; overflow-wrap: anywhere; }
+.solar-review-wrong { color: #ee9a9a; }
+.solar-review-correct { color: var(--accent); font-weight: 700; }
