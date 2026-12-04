@@ -562,3 +562,14 @@ body.solar-modal-open { overflow: hidden; }
 .solar-review-card p { font-size: 14px; overflow-wrap: anywhere; }
 .solar-review-wrong { color: #ee9a9a; }
 .solar-review-correct { color: var(--accent); font-weight: 700; }
+/* Korean site wordmark. */
+.brand { font-size: 22px; letter-spacing: -0.7px; }
+.brand .mark { flex-shrink: 0; }
+@media (max-width: 1100px) {
+  header .header-note { display: none; }
+}
+@media (max-width: 760px) {
+  header { flex-wrap: wrap; gap: 16px; }
+  .brand { font-size: 20px; }
+  header nav { flex-wrap: wrap; }
+}
